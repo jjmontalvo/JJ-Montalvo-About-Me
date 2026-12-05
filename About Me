@@ -1,0 +1,64 @@
+!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About Me</title>
+  <link rel="stylesheet" href="style.css" type="text/css" />
+</head>
+<body>
+  <header>
+    <h1>JJ Montalvo</h1>
+    <hr>
+    <p>Student at the
+      <a href="https://www.uoregon.edu/">University of Oregon</a>
+    </p>
+  </header>
+
+  <main>
+    <section>
+      <h2>About Me</h2>
+      <p>I am in my first year at UO.</p>
+      <p>My classes this term:</p>
+      <ul>
+        <li>CS 110</li>
+        <li>BA 101</li>
+        <li>MATH 111</li>
+        <li>ANTH 225</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>My Projects</h2>
+      <ul>
+        <li><a href="project4.py">Project 4: Text Statistics & Tokenization</a>[cite: 2]</li>
+        <li><a href="project5.py">Project 5: Gutenberg Book Analysis</a>[cite: 1, 3]</li>
+        <li><a href="project7.ipynb">Project 7: Student Habits vs Academic Performance Analysis</a></li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Things I Like</h2>
+      <ul>
+        <li>Playing video games</li>
+        <li>Hanging out with friends</li>
+        <li>Watching and playing sports</li>
+        <li>Going to the movies</li>
+        <li><a href="https://boxd.it/g1lgB">Letterboxd</a></li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Welcome to My First Webpage!</h2>
+      <h3>About Me</h3>
+      <p>This is my first attempt at using CSS to style a web page.</p>
+      <ul>
+        <li>I like coding</li>
+        <li>I like learning HTML</li>
+      </ul>
+      <a href="https://www.google.com/">Visit Google</a>
+      <img src="sample-image.jpg" alt="A picture I like" />
+    </section>
+  </main>
+</body>
+</html>
